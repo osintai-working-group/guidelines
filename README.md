@@ -6,7 +6,8 @@ Our work focuses on investigative methodologies, critical evaluation of AI outpu
 
 ## Publications
 
-- AI-Assisted OSINT Practitioner Guidelines — Public Version 2
+- [AI-Assisted OSINT Practitioner Guidelines — Public Version 2](2026.12.01_guidelinesv2.pdf)
+- [SHA256SUMS](SHA256SUMS)
 
 ## Contact
 
