@@ -24,6 +24,10 @@ The Guidelines do not prescribe a particular tool or workflow, nor do they assum
 
 - [AI-Assisted OSINT Practitioner Guidelines — Public Version 2](2026.12.01_guidelinesv2.pdf)
 - [SHA256SUMS](SHA256SUMS)
+- [Zenodo archival copy — version 2](https://doi.org/10.5281/zenodo.25069239)
+- [DOI for all versions](https://doi.org/10.5281/zenodo.25069238)
+
+**Suggested citation:** OSINT & AI Practitioner Working Group. (2026). *AI-Assisted OSINT Practitioner Guidelines* (Version 2). OSINT & AI Practitioner Working Group. https://doi.org/10.5281/zenodo.25069239
 
 The 53-page document includes:
 
