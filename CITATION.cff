@@ -4,6 +4,8 @@ title: "AI-Assisted OSINT Practitioner Guidelines"
 authors:
   - name: "OSINT & AI Practitioner Working Group"
 version: "2"
+date-released: 2026-12-07
+doi: "10.5281/zenodo.25069239"
 license: CC-BY-SA-4.0
 url: "https://github.com/osintai-working-group/guidelines"
 preferred-citation:
@@ -14,4 +16,5 @@ preferred-citation:
   year: 2026
   month: 12
   version: "2"
+  doi: "10.5281/zenodo.25069239"
   url: "https://github.com/osintai-working-group/guidelines"
