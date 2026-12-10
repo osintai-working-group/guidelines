@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you reference these Guidelines, please cite the original publication. Individual authors are credited in the PDF."
+title: "AI-Assisted OSINT Practitioner Guidelines"
+authors:
+  - name: "OSINT & AI Practitioner Working Group"
+version: "2"
+license: CC-BY-SA-4.0
+url: "https://github.com/osintai-working-group/guidelines"
+preferred-citation:
+  type: report
+  title: "AI-Assisted OSINT Practitioner Guidelines"
+  authors:
+    - name: "OSINT & AI Practitioner Working Group"
+  year: 2026
+  month: 12
+  version: "2"
+  url: "https://github.com/osintai-working-group/guidelines"
