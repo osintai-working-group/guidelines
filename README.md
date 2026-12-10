@@ -47,6 +47,12 @@ The process view below illustrates how the 17 guidelines fit into an investigati
 
 These guidelines constitute a living document informed by published research and practitioner experience. Not every proposed safeguard has been tested in OSINT work. They are not legal advice and do not replace applicable law, professional standards, organisational policy or specialist advice.
 
+## Practitioner feedback
+
+We welcome voluntary, constructive feedback from practitioners, including practical experiences, identified limitations, suggested improvements and supporting evidence. Please use the [Practitioner Feedback submission template](feedback/TEMPLATE.md) to submit feedback via a GitHub pull request or email.
+
+Feedback will be assessed by the Working Group to inform future revisions; submission does not imply acceptance or endorsement. Please do not share sensitive case information or personal data.
+
 ## Contact
 
 osintai-working-group@proton.me
